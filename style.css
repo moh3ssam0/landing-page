@@ -29,3 +29,34 @@ a{
     text-decoration: none;
     color: whitesmoke;
 }
+
+.hero-section{
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+    gap: 48px;
+    height: 500px;
+    flex-wrap: wrap;
+}
+
+.hero-section .title{
+    font-size: 48px;
+    font-weight: 800;
+    width: 500px;
+}
+
+.hero-section p{
+    width: 500px;
+}
+
+.hero-section button{
+    font-size: 18px;
+    font-weight: bold;
+    color: whitesmoke;
+    background-color: rgb(3, 93, 209);
+    padding: 8px 32px;
+    border-radius: 15px;
+    border: 0px;
+}

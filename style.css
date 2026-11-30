@@ -57,7 +57,7 @@ a{
 
 }
 
-.hero-section button{
+.sign-up-button{
     font-size: 18px;
     font-weight: bold;
     color: whitesmoke;
@@ -130,4 +130,44 @@ a{
     font-weight: bold;
     padding-right: 16px;
     align-self: flex-end;
+}
+
+/* call to action section */
+.call-to-action{
+    padding: 72px 160px;
+}
+
+.call-to-action .card{
+    background-color: #3882F6;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    padding: 36px 48px;
+    width: auto;
+}
+
+.call-to-action .card .text .title{
+    font-size: 24px;
+    font-weight: bold;
+    color: #F9FAF8;
+}
+
+.call-to-action .card .text p{
+    color: lightgray;
+}
+
+.call-to-action .card .sign-up-button{
+    /* same style of the button in hero section in addition to next styles */
+    border: 2px solid #E5E7EB;
+    align-self: center;
+}
+
+/* footer */
+.footer{
+    background-color: #1F2937;
+    color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
 }

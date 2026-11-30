@@ -4,13 +4,14 @@ body{
     font-family: Roboto, sans-serif;
 }
 
+/* header */
 .header{
     display: flex;
     justify-content: space-around;
     height: 70px;
     align-items: center;
     background-color: #1F2937;
-    color: whitesmoke;
+    color: #F9FAF8;
     font-size: 32px;
     font-weight: 900;
 }
@@ -30,33 +31,80 @@ a{
     color: whitesmoke;
 }
 
+/* hero section */
 .hero-section{
     background-color: #1F2937;
     display: flex;
     justify-content: center;
     align-items: center;
-    color: whitesmoke;
+    color: #F9FAF8;
     gap: 48px;
-    height: 500px;
+    padding: 48px;
     flex-wrap: wrap;
 }
 
 .hero-section .title{
     font-size: 48px;
-    font-weight: 800;
+    font-weight: 900;
     width: 500px;
+    color: #F9FAF8;
 }
 
 .hero-section p{
     width: 500px;
+    font-size: 18px;
+    color: #E5E7EB;
+
 }
 
 .hero-section button{
     font-size: 18px;
     font-weight: bold;
     color: whitesmoke;
-    background-color: rgb(3, 93, 209);
+    background-color: #3882F6;
     padding: 8px 32px;
-    border-radius: 15px;
+    border-radius: 10px;
     border: 0px;
+}
+
+.hero-section img{
+    width : 500px;
+    height : 316px;
+}
+
+
+/* Information section */
+.information{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 74px 0px;
+}
+
+.information .title{
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    padding: 32px;
+}
+
+.information .card-container{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.information .card{
+    width: 210px;
+    padding: 16px;
+    text-align: center;
+}
+
+.information img{
+    width: 200px;
+    height: 127px;
+    border: 4px solid rgb(3 93 209 );
+    border-radius: 25px;
+    
 }

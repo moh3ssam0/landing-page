@@ -8,7 +8,7 @@ body{
 .header{
     display: flex;
     justify-content: space-around;
-    height: 70px;
+    padding: 32px 72px;
     align-items: center;
     background-color: #1F2937;
     color: #F9FAF8;
@@ -166,8 +166,6 @@ a{
 .footer{
     background-color: #1F2937;
     color: #E5E7EB;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 70px;
+    padding: 32px 72px;
+    text-align: center;
 }
